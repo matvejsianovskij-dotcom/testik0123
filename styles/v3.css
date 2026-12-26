@@ -1,0 +1,36 @@
+/* NeuralEdge V3 */
+.v3-field[hidden],.field-block[hidden],.v3-drop [hidden],#v3Panel[hidden]{display:none !important}
+.v3-field{display:flex;flex-direction:column;gap:4px}
+.v3-label{font-size:14px;color:#ccc}
+.v3-drop{
+    position:relative;display:block;width:100%;min-height:128px;padding:0;overflow:hidden;cursor:pointer;
+    border-radius:10px;border:1px dashed rgba(26,188,156,.55);background:rgba(26,188,156,.06);color:#fff;font:inherit;
+}
+.v3-drop:focus-visible{outline:2px solid #1abc9c;outline-offset:2px}
+.v3-field.is-over .v3-drop{background:rgba(26,188,156,.18);border-style:solid}
+.v3-empty{display:flex;flex-direction:column;align-items:center;gap:6px;padding:18px 12px}
+.v3-drop img.v3-logo{width:72px;height:66px;background:none;object-fit:contain}
+.v3-empty b{font-size:15px}
+.v3-empty small{font-size:12px;color:#aab}
+.v3-drop img{display:block;width:100%;height:150px;object-fit:contain;background:#0e1621}
+.v3-change{position:absolute;inset-inline-end:8px;bottom:8px;padding:5px 10px;font-size:12px;border-radius:8px;background:rgba(14,22,33,.88)}
+.v3-error{font-size:13px;color:#ff8a80}
+.v3-error:empty{display:none}
+
+body.v3-open .wave-loader{display:none}
+
+.v3-result{text-align:start;overflow-wrap:anywhere}
+.v3-none{padding:16px;border-radius:12px;font-size:20px;font-weight:700;color:#fff;text-align:center;background:var(--c-glass2);border:1px solid var(--c-stroke2)}
+.v3-result .rg2-pair{margin-top:10px}
+.v3-result .rg2-list{margin-bottom:12px}
+.v3-result h4{font-size:13px;color:#8aa4c0;margin:14px 0 6px}
+.v3-result p{line-height:1.45}
+.v3-result ul{padding-inline-start:18px;line-height:1.45}
+.v3-result li+li{margin-top:4px}
+.v3-result .v3-risk{margin-top:10px;font-size:11px;line-height:1.4;color:#8b95a8;text-align:center}
+
+/* короткая карточка не должна давать FAQ наезжать на форму */
+body.v3-open .glass-signal{min-height:var(--raise,0px)}
+
+/* NeuralEdge V3 в окне выбора модели: на всю ширину */
+.md-chip[data-id="NE_V3"]{grid-column:1 / -1;justify-content:center;text-align:center}
